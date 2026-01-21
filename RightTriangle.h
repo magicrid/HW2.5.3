@@ -1,4 +1,4 @@
-#ifndef RIGHTTRIANGLE_H
+﻿#ifndef RIGHTTRIANGLE_H
 #define RIGHTTRIANGLE_H
 
 #include "Triangle.h"

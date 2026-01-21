@@ -1,8 +1,8 @@
-#include <iostream>
+ï»¿#include <iostream>
 
 #include "Square.h"
 
 Square::Square(double side)
     : Rectangle(side, side) {}
 
-std::string Square::get_type() const { return "Êâàäğàò"; }
+std::string Square::get_type() const { return "ĞšĞ²Ğ°Ğ´Ñ€Ğ°Ñ‚"; }

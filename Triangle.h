@@ -1,11 +1,11 @@
-#ifndef TRIANGLE_H
+﻿#ifndef TRIANGLE_H
 #define TRIANGLE_H
 
 #include "Figure.h"
 
 class Triangle : public Figure
 {
-protected:
+private:
     double a, b, c;
     double A, B, C;
 public:

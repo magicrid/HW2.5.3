@@ -1,9 +1,9 @@
-#ifndef RECTANGLE_H
+п»ї#ifndef RECTANGLE_H
 #define RECTANGLE_H
 
 #include "Parallelogram.h"
 
-class Rectangle : public Parallelogram // Прямоугольник (a = c, b = d, все углы = 90)
+class Rectangle : public Parallelogram // РџСЂСЏРјРѕСѓРіРѕР»СЊРЅРёРє (a = c, b = d, РІСЃРµ СѓРіР»С‹ = 90)
 {
 public:
     Rectangle(double a, double b);

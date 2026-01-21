@@ -1,9 +1,9 @@
-#ifndef RHOMBUS_H
+п»ї#ifndef RHOMBUS_H
 #define RHOMBUS_H
 
 #include "Parallelogram.h"
 
-class Rhombus : public Parallelogram // Ромб (все стороны равны, A = C, B = D)
+class Rhombus : public Parallelogram // Р РѕРјР± (РІСЃРµ СЃС‚РѕСЂРѕРЅС‹ СЂР°РІРЅС‹, A = C, B = D)
 {
 public:
     Rhombus(double side, double A, double B);

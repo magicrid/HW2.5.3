@@ -1,4 +1,4 @@
-#include <iostream>
+п»ї#include <iostream>
 
 #include "Triangle.h"
 
@@ -12,12 +12,12 @@ double Triangle::get_A() const { return A; }
 double Triangle::get_B() const { return B; }
 double Triangle::get_C() const { return C; }
 
-std::string Triangle::get_type() const { return "Треугольник"; }
+std::string Triangle::get_type() const { return "РўСЂРµСѓРіРѕР»СЊРЅРёРє"; }
 
 void Triangle::print_info () const
 {
     std::cout << get_type() << ":" << std::endl;
-    std::cout << "Стороны: a=" << get_a() << " b=" << get_b() << " c=" << get_c() << std::endl;
-    std::cout << "Углы: A=" << get_A() << " B=" << get_B() << " C=" << get_C() << std::endl;
+    std::cout << "РЎС‚РѕСЂРѕРЅС‹: a=" << get_a() << " b=" << get_b() << " c=" << get_c() << std::endl;
+    std::cout << "РЈРіР»С‹: A=" << get_A() << " B=" << get_B() << " C=" << get_C() << std::endl;
     std::cout << std::endl;
 }

@@ -1,11 +1,11 @@
-#ifndef QUADRILATERAL_H
+﻿#ifndef QUADRILATERAL_H
 #define QUADRILATERAL_H
 
 #include "Figure.h"
 
 class Quadrilateral : public Figure
 {
-protected:
+private:
     double a, b, c, d;
     double A, B, C, D;
 
